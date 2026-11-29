@@ -20,7 +20,7 @@ Mes projets portent sur deux axes : **la banque-assurance** et **l'analyse de pe
 - **Entrepôt de données bancaire** : alimentation SSIS et reporting crédit sur les données Berka (SQL Server, SSIS, Power BI)
 - **Pilotage de la performance d'un SI bancaire** : collecte automatisée, conformité de l'inventaire, suivi des SLA (Python, PowerShell, Grafana, Power BI)
 - **Pilotage d'un portefeuille d'assurance auto** : fréquence, coût moyen, ratio S/P par segment (SQL, R, Power BI)
-- **Construction d'un entrepot de donnée avec dbt**
+- **Construction d'un entrepot de données avec dbt ** : 
 ## Me contacter
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/teddy-ngouana/)
