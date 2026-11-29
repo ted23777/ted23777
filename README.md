@@ -1,6 +1,6 @@
 ### Bonjour 👋 Je suis Teddy 👨‍💻
 
-**Data Analyst | Consultant Data / BI | Data Engineer** · Ingénieur informatique (3iL, 2026)
+**Data Analyst | Consultant Data / BI | Data Engineer** · 
 
 Je conçois des dashboards et j'automatise des chaînes de traitement de données. J'ai travaillé à deux reprises en milieu bancaire : migration de solutions de reporting, gestion d'inventaire automatisée par scripts PowerShell et Python (API REST), conception et évolution de dashboards Power BI et Grafana.
 
