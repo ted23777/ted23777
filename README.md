@@ -1,20 +1,27 @@
 ### Bonjour 👋 Je suis Teddy 👨‍💻
 
-Data Analyst | Consultant Data / BI | Data Engineer
+**Data Analyst | Consultant Data / BI | Data Engineer** · Ingénieur informatique (3iL, 2026)
 
-Je conçois des dashboards et j'automatise des chaînes de traitement de données, j'ai eu à travailler dans le milieu bancaires à deux reprises et au cours de ces expériences j'ai eu à travailler sur des projets de migration de solutions de reporting et de gestion d'inventaire via des scripts d'automatisation PowerShell + Python/API REST, ainsi que la conception et l'évolution de dashboards Power BI et Grafana.
+Je conçois des dashboards et j'automatise des chaînes de traitement de données. J'ai travaillé à deux reprises en milieu bancaire : migration de solutions de reporting, gestion d'inventaire automatisée par scripts PowerShell et Python (API REST), conception et évolution de dashboards Power BI et Grafana.
 
-`SQL Server` · `SQL` · `PostgreSQL` · `Power BI` · `Power Query` · `DAX` · `Python` · `R` · `Git` · `Docker` · `Grafana` · `Java` 
+Mes projets portent sur deux axes : **la banque-assurance** et **l'analyse de performance**.
+
+`SQL Server` · `T-SQL` · `SSIS` · `PostgreSQL` · `Power BI` · `Power Query` · `DAX` · `Python` · `R` · `Git` · `Docker` · `Grafana` · `Java`
 
 ## Projets
 
 | Aperçu | Projet | Technologies |
-|:-------------:|:-------------:|:----------|
-| <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes"><img src="https://github.com/ted23777/adventureworks-sql-analyse-ventes/blob/main/visuels/visu_results_sql_adventureworks_analyse.gif" width="85%" /></a> | <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes">Analyse des ventes AdventureWorks</a><br/>Segmentation clients, performance produits et évolution du CA en via SQL | SQL, T-SQL |
-| <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard"><img src="https://github.com/ted23777/global-superstore-powerbi-dashboard/blob/main/src/r%C3%A9sultats%20pages.gif" width="85%" /></a> | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard">Dashboard commercial Global Superstore</a><br/>Suivi du CA, de la marge et des délais de livraison par région | Power BI, Power Query, DAX |
-| <a href="https://github.com/ted23777/powerbi-prime-video-analyse-audience"><img src="https://github.com/ted23777/powerbi-prime-video-analyse-audience/blob/main/src/visu_dash_power_bi_users_prime.gif" width="85%" /></a> | <a href="https://github.com/ted23777/powerbi-prime-video-analyse-audience">Analyse d'audience Prime Video</a><br/>Afin d'identifier les axes les plus rentables pour de nouveaux projets | Power BI, Power Query |
+|:-------------:|:-------------|:----------|
+| <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes"><img src="https://github.com/ted23777/adventureworks-sql-analyse-ventes/blob/main/visuels/visu_results_sql_adventureworks_analyse.gif" width="85%" /></a> | <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes">**Analyse des ventes AdventureWorks**</a><br/>Sur quoi repose le chiffre d'affaires d'un distributeur : concentration clients, marge par produit, mix de canaux | SQL Server, T-SQL, Docker |
+| <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard"><img src="https://github.com/ted23777/global-superstore-powerbi-dashboard/blob/main/src/r%C3%A9sultats%20pages.gif" width="85%" /></a> | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard">**Dashboard commercial Global Superstore**</a><br/>Croissance, impact des remises sur la marge, rentabilité produit et délais de livraison | Power BI, Power Query, DAX |
 
+## En cours
+
+- **Entrepôt de données bancaire** : alimentation SSIS et reporting crédit sur les données Berka (SQL Server, SSIS, Power BI)
+- **Pilotage de la performance d'un SI bancaire** : collecte automatisée, conformité de l'inventaire, suivi des SLA (Python, PowerShell, Grafana, Power BI)
+- **Pilotage d'un portefeuille d'assurance auto** : fréquence, coût moyen, ratio S/P par segment (SQL, R, Power BI)
+- **Construction d'un entrepot de donnée avec dbt**
 ## Me contacter
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/teddy-job-ngouana/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/teddy-ngouana/)
 [![Email](https://img.shields.io/badge/-Email-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:teddyngouana@gmail.com)
