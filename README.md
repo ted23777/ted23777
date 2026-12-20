@@ -16,7 +16,7 @@ Mes projets portent sur deux axes : **la banque-assurance** et **l'analyse de pe
 | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard"><img src="https://github.com/ted23777/global-superstore-powerbi-dashboard/blob/main/src/r%C3%A9sultats%20pages.gif" width="85%" /></a> | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard">**Dashboard commercial Global Superstore**</a><br/>Croissance, impact des remises sur la marge, rentabilité produit et délais de livraison | Power BI, Power Query, DAX |
 
 ## Projets en cours
-- **Construction d'un entrepot de données avec dbt ** : suite du projet adventureworks
+- **Construction d'un entrepot de données avec dbt** : suite du projet Adventureworks avec la partie analytique
 - **Entrepôt de données bancaire** : alimentation SSIS et reporting crédit sur les données Berka (SQL Server, SSIS, Power BI)
 
 # les prochains projets
