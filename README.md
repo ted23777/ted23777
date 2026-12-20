@@ -12,15 +12,17 @@ Mes projets portent sur deux axes : **la banque-assurance** et **l'analyse de pe
 
 | Aperçu | Projet | Technologies |
 |:-------------:|:-------------|:----------|
-| <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes"><img src="https://github.com/ted23777/adventureworks-sql-analyse-ventes/blob/main/visuels/visu_results_sql_adventureworks_analyse.gif" width="85%" /></a> | <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes">**Analyse des ventes AdventureWorks**</a><br/>Sur quoi repose le chiffre d'affaires d'un distributeur : concentration clients, marge par produit, mix de canaux | SQL Server, T-SQL, Docker |
+| <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes"><img src="https://github.com/ted23777/adventureworks-sql-analyse-ventes/blob/main/docs/visu_results_sql_adventureworks_analyse.gif" width="85%" /></a> | <a href="https://github.com/ted23777/adventureworks-sql-analyse-ventes">**Analyse des ventes AdventureWorks**</a><br/>Sur quoi repose le chiffre d'affaires d'un distributeur : concentration clients, marge par produit, mix de canaux | SQL Server, T-SQL, Docker |
 | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard"><img src="https://github.com/ted23777/global-superstore-powerbi-dashboard/blob/main/src/r%C3%A9sultats%20pages.gif" width="85%" /></a> | <a href="https://github.com/ted23777/global-superstore-powerbi-dashboard">**Dashboard commercial Global Superstore**</a><br/>Croissance, impact des remises sur la marge, rentabilité produit et délais de livraison | Power BI, Power Query, DAX |
 
-## En cours
-
+## Projets en cours
+- **Construction d'un entrepot de données avec dbt ** : suite du projet adventureworks
 - **Entrepôt de données bancaire** : alimentation SSIS et reporting crédit sur les données Berka (SQL Server, SSIS, Power BI)
+
+# les prochains projets
 - **Pilotage de la performance d'un SI bancaire** : collecte automatisée, conformité de l'inventaire, suivi des SLA (Python, PowerShell, Grafana, Power BI)
 - **Pilotage d'un portefeuille d'assurance auto** : fréquence, coût moyen, ratio S/P par segment (SQL, R, Power BI)
-- **Construction d'un entrepot de données avec dbt ** : 
+
 ## Me contacter
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/teddy-ngouana/)
